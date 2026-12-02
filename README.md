@@ -1,5 +1,9 @@
 # PSEB-Assignment-Week2
 3D MAze
+# VIDEO LINK
+UPLOADED ON GOOGLE DRIVE:
+https://drive.google.com/file/d/1KmEu0CyN-a4V1VrIepHRvYRLYlJ6Frw8/view?usp=sharing
+
 # Unity Week 2 – 3D Maze with Animated Obstacles
 
 A playable 3D maze. The player walks from START to FINISH while avoiding obstacles animated by custom C# scripts.
@@ -11,16 +15,8 @@ A playable 3D maze. The player walks from START to FINISH while avoiding obstacl
 | **Unity version** | 6.1 (6000.1.15f1) |
 | **Render pipeline** | Universal Render Pipeline (URP) |
 | **Maze scene** | `Assets/Scenes/3DMaze.unity` |
-| **Starter Assets package** | Starter Assets – ThirdPerson (Unity Technologies), version **X.X.X** *(check Window > Package Management > Package Manager > In Project)* |
+| **Starter Assets package** | Starter Assets – ThirdPerson (Unity Technologies), version **2.0.2** *(check Window > Package Management > Package Manager > In Project)* |
 
-## Opening Steps
-
-1. Clone or download this repository.
-2. Open **Unity Hub** > **Add** > select the project folder.
-3. Open it with Unity **6000.1.15f1** (install this version through Unity Hub if needed).
-4. Wait for Unity to import the project and resolve its packages (Input System, Cinemachine).
-5. In the Project window, open `Assets/Scenes/3DMaze.unity`.
-6. Press **Play** and click inside the Game view so it captures the mouse.
 
 ## Player Controls
 
@@ -36,7 +32,7 @@ The player uses the third-person controller from Unity Starter Assets, with its 
 
 ## How to Play
 
-- Start on the green **START** pad (top-left of the maze).
+- Start on the green **START** pad.
 - Follow the one continuous route to the red **FINISH** pad.
 - The maze has dead ends and animated obstacles. Time your movement to get past them.
 - Reaching the marked FINISH area completes the maze. Automatic win detection is not included in this assignment.
@@ -94,7 +90,7 @@ Continuously rotates a cube, cylinder or bar around a chosen local axis.
 ## Third-Party Content
 
 - **Starter Assets – ThirdPerson** by Unity Technologies, used under the Unity Asset Store / Unity licence terms. The supplied player and camera scripts are used as provided.
-- **AllSky Free** skybox *(if included)*, used under its Asset Store licence. Please re-import it from the Asset Store if it is not in the repository.
+- **AllSky Free (1.1.0)** skybox, used under its Asset Store licence. Please re-import it from the Asset Store if it is not in the repository.
 
 ## Notes
 
