@@ -14,9 +14,10 @@ GameObject:
   - component: {fileID: 406784167913959799}
   - component: {fileID: 3356398056661167892}
   - component: {fileID: 5228959495352333976}
+  - component: {fileID: 3530692398313428462}
   m_Layer: 0
   m_Name: RotatingObstacle
-  m_TagString: Untagged
+  m_TagString: ObstacleTag
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -104,7 +105,7 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
@@ -154,3 +155,16 @@ MonoBehaviour:
   rotationEnabled: 1
   rotationAxis: {x: 10, y: 1, z: 0}
   rotationSpeed: 90
+--- !u!114 &3530692398313428462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6995227511884782954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7843f8819401e44238a764c06cbd2e5e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  damage: 10

@@ -14,9 +14,10 @@ GameObject:
   - component: {fileID: 5171862986498350302}
   - component: {fileID: 7919775241831071574}
   - component: {fileID: 5825713601520053774}
+  - component: {fileID: -2501320249198070449}
   m_Layer: 0
   m_Name: ScalingObstacle
-  m_TagString: Untagged
+  m_TagString: ObstacleTag
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -104,7 +105,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -153,3 +154,16 @@ MonoBehaviour:
   minScale: 1
   maxScale: 6
   scaleSpeed: 2
+--- !u!114 &-2501320249198070449
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 749794342699926527}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7843f8819401e44238a764c06cbd2e5e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  damage: 10
