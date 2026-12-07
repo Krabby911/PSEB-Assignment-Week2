@@ -7,11 +7,12 @@ TagManager:
   - CinemachineTarget
   - CoinTag
   - ObstacleTag
+  - Enemy
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - NoNav
   - Water
   - UI
   - 
