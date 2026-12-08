@@ -1,12 +1,21 @@
 # PSEB-Assignment-Week2
 3D MAze
-# VIDEO LINK
+
+# Unity Week 3 – 3D Maze with Animated Obstacles, COIN COLLECTION, HEALTH MANAGEMENT, NAVMESH ENEMY, PANELS AND LEVEL COMPLETION 
+
+A playable 3D maze. The player walks from START to FINISH while avoiding obstacles animated by custom C# scripts, collecting coins avoiding enemy and finishing level after collecting all coins.
+
+# WEEK 3 VIDEO LINK
 UPLOADED ON GOOGLE DRIVE:
-https://drive.google.com/file/d/1KmEu0CyN-a4V1VrIepHRvYRLYlJ6Frw8/view?usp=sharing
+https://drive.google.com/file/d/1_GQAuxoNDDwku3YdV4ruclnmWBHI7FUu/view?usp=sharing
 
 # Unity Week 2 – 3D Maze with Animated Obstacles
 
 A playable 3D maze. The player walks from START to FINISH while avoiding obstacles animated by custom C# scripts.
+
+# WEEK 2 VIDEO LINK
+UPLOADED ON GOOGLE DRIVE:
+https://drive.google.com/file/d/1KmEu0CyN-a4V1VrIepHRvYRLYlJ6Frw8/view?usp=sharing
 
 ## Project Information
 
